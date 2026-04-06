@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Remind Me Later",
+  "version": "1.0.0",
+  "description": "Save any page to Remind Me Later with a reminder schedule",
+  "permissions": ["identity", "storage", "activeTab", "tabs"],
+  "host_permissions": [
+    "https://cxxgwbkvmqfggqrqoefo.supabase.co/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Remind Me Later"
+  }
+}
