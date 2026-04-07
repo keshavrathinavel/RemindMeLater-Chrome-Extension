@@ -3,7 +3,7 @@
   "name": "Remind Me Later",
   "version": "1.0.0",
   "description": "Save any page to Remind Me Later with a reminder schedule",
-  "permissions": ["identity", "storage", "activeTab", "tabs"],
+  "permissions": ["identity", "storage", "activeTab"],
   "host_permissions": [
     "https://cxxgwbkvmqfggqrqoefo.supabase.co/*"
   ],
